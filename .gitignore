@@ -1,0 +1,14 @@
+log
+apis.txt
+*.pyc
+**/__pycache__
+__pycache__/
+revision.md
+.vscode
+SARPAgent/optimizer/logs
+SARPAgent/optimizer/logs_fairness
+docs
+test/generate_data
+social_net_log
+media
+rebuttal
